@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mystructures.com/sitemap.xml
